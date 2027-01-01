@@ -6,7 +6,7 @@ metadata:
 spec:
   project: app1-project
   source:
-    repoURL: https://github.com/CloudWithVarJosh/app1-backend-config.git
+    repoURL: https://github.com/teja6177/app1-backend-config.git
     targetRevision: HEAD
     path: backend
   destination:
